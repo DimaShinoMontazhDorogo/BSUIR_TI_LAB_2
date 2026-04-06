@@ -1,0 +1,16 @@
+C:\Users\sorok\source\repos\LFSR_Cipher\LFSR_Cipher\bin\Debug\net10.0-windows\LFSR_Cipher.exe
+C:\Users\sorok\source\repos\LFSR_Cipher\LFSR_Cipher\bin\Debug\net10.0-windows\LFSR_Cipher.deps.json
+C:\Users\sorok\source\repos\LFSR_Cipher\LFSR_Cipher\bin\Debug\net10.0-windows\LFSR_Cipher.runtimeconfig.json
+C:\Users\sorok\source\repos\LFSR_Cipher\LFSR_Cipher\bin\Debug\net10.0-windows\LFSR_Cipher.dll
+C:\Users\sorok\source\repos\LFSR_Cipher\LFSR_Cipher\bin\Debug\net10.0-windows\LFSR_Cipher.pdb
+C:\Users\sorok\source\repos\LFSR_Cipher\LFSR_Cipher\obj\Debug\net10.0-windows\LFSR_Cipher.Form1.resources
+C:\Users\sorok\source\repos\LFSR_Cipher\LFSR_Cipher\obj\Debug\net10.0-windows\LFSR_Cipher.csproj.GenerateResource.cache
+C:\Users\sorok\source\repos\LFSR_Cipher\LFSR_Cipher\obj\Debug\net10.0-windows\LFSR_Cipher.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sorok\source\repos\LFSR_Cipher\LFSR_Cipher\obj\Debug\net10.0-windows\LFSR_Cipher.AssemblyInfoInputs.cache
+C:\Users\sorok\source\repos\LFSR_Cipher\LFSR_Cipher\obj\Debug\net10.0-windows\LFSR_Cipher.AssemblyInfo.cs
+C:\Users\sorok\source\repos\LFSR_Cipher\LFSR_Cipher\obj\Debug\net10.0-windows\LFSR_Cipher.csproj.CoreCompileInputs.cache
+C:\Users\sorok\source\repos\LFSR_Cipher\LFSR_Cipher\obj\Debug\net10.0-windows\LFSR_Cipher.dll
+C:\Users\sorok\source\repos\LFSR_Cipher\LFSR_Cipher\obj\Debug\net10.0-windows\refint\LFSR_Cipher.dll
+C:\Users\sorok\source\repos\LFSR_Cipher\LFSR_Cipher\obj\Debug\net10.0-windows\LFSR_Cipher.pdb
+C:\Users\sorok\source\repos\LFSR_Cipher\LFSR_Cipher\obj\Debug\net10.0-windows\LFSR_Cipher.genruntimeconfig.cache
+C:\Users\sorok\source\repos\LFSR_Cipher\LFSR_Cipher\obj\Debug\net10.0-windows\ref\LFSR_Cipher.dll

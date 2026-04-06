@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "LFSR_Cipher/1.0.0": {
+        "runtime": {
+          "LFSR_Cipher.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "LFSR_Cipher/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
